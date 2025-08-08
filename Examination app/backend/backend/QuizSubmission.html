@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Submission</title>
+    <style>
+        body {
+            background: #f8f9fa;
+            font-family: Arial, sans-serif;
+        }
+
+        .quiz-container {
+            width: 700px;
+            margin: 50px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .question {
+            margin-bottom: 20px;
+        }
+
+        .question p {
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #17a2b8;
+            color: white;
+            border: none;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #138496;
+        }
+    </style>
+</head>
+<body>
+
+<div class="quiz-container">
+    <h2>Submit Your Quiz</h2>
+    <form action="/submit-quiz" method="POST">
+        <div class="question">
+            <p>1. What is the capital of France?</p>
+            <label><input type="radio" name="q1" value="Paris" required> Paris</label>
+            <label><input type="radio" name="q1" value="London"> London</label>
+            <label><input type="radio" name="q1" value="Rome"> Rome</label>
+        </div>
+
+        <div class="question">
+            <p>2. Which language is used for web apps?</p>
+            <label><input type="radio" name="q2" value="Python" required> Python</label>
+            <label><input type="radio" name="q2" value="HTML"> HTML</label>
+            <label><input type="radio" name="q2" value="C++"> C++</label>
+        </div>
+
+        <div class="question">
+            <p>3. 2 + 2 = ?</p>
+            <label><input type="radio" name="q3" value="3" required> 3</label>
+            <label><input type="radio" name="q3" value="4"> 4</label>
+            <label><input type="radio" name="q3" value="5"> 5</label>
+        </div>
+
+        <button type="submit">Submit Quiz</button>
+    </form>
+</div>
+
+</body>
+</html>

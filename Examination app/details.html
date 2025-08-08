@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Details Form</title>
+</head>
+<body>
+    <h2>Welcome, {{ username }}</h2>
+    <form method="post" action="/submit">
+        <input type="hidden" name="user_id" value="{{ user_id }}">
+        <input type="hidden" name="username" value="{{ username }}">
+        <label>Course:</label><input type="text" name="course" required><br>
+        <label>Interest:</label><input type="text" name="interest" required><br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

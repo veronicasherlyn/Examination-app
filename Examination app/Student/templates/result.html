@@ -1,0 +1,11 @@
+{% if result.score %}
+  <h2>Score: {{ result.score }}</h2>
+  <p><b>Feedback:</b> {{ result.feedback }}</p>
+{% else %}
+  <h2>Your Quiz Results</h2>
+  <ul>
+    {% for r in result.results %}
+      <li>{{ r.topic }} – {{ r.score }}<br><i>{{ r.feedback }}</i></li>
+    {% endfor %}
+  </ul>
+{% endif %}
